@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.docx -text
+/vendor/shermo-2.6.2-linux-x86_64/Shermo binary
+/vendor/shermo-2.6.2-linux-x86_64/LICENSE.txt -text

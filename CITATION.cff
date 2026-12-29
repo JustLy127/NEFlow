@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software and the external programs used in your calculations."
+type: software
+title: "NEFlow: Automated Conformer-Weighted NMR and ECD Workflows for Natural Product Structure Elucidation on Slurm Clusters"
+repository-code: "https://github.com/JustLy127/NEFlow"
+authors:
+  - family-names: "Xu"
+    given-names: "Quan"
+    affiliation: "School of Pharmaceutical Science and Technology, Faculty of Medicine, Tianjin University, Tianjin 300072, China"
+  - family-names: "Du"
+    given-names: "Yeqing"
+    affiliation: "State Key Laboratory of Microbial Metabolism and School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai 200240, China; Zhangjiang Institute for Advanced Study, Shanghai Jiao Tong University, Shanghai 201203, China"
+version: "1.5.2"
+date-released: "2026-12-29"
+license: "GPL-2.0-only"
