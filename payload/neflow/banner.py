@@ -4,8 +4,10 @@ import sys
 import textwrap
 import unicodedata
 
-ACKNOWLEDGMENT = ('We thank Quan Xu (Tianjin University) for developing NEFlow, '
-                 'which was used to automate the computational workflow in this study.')
+CITATION = ('Xu, Q.; Du, Y. NEFlow: Automated Conformer-Weighted NMR and ECD Workflows '
+            'for Natural Product Structure Elucidation on Slurm Clusters. '
+            'ChemRxiv 2026. DOI: 10.26434/chemrxiv.15015330/v1.')
+ACKNOWLEDGMENT = CITATION
 ART = (
     r'    _   _____________',
     r'   / | / / ____/ ____/ /___ _      __',
@@ -43,8 +45,8 @@ def render(width=None, *, unicode=True, script=True):
     else:
         # Compact layout retains identity without a half-wrapped frame.
         lines = ['NEFlow', '𝓛𝔂' if unicode and script else 'Ly']
-    lines += ['', *textwrap.wrap('Suggested acknowledgment:', width=available),
-              *textwrap.wrap(ACKNOWLEDGMENT, width=available,
+    lines += ['', *textwrap.wrap('Please cite:', width=available),
+              *textwrap.wrap(CITATION, width=available,
                              break_long_words=False, break_on_hyphens=False), '']
     return '\n'.join(lines)
 

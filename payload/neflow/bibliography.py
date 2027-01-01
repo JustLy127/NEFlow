@@ -2,6 +2,7 @@
 import re
 
 REFERENCES = {
+    'neflow': 'Xu, Q.; Du, Y. NEFlow: Automated Conformer-Weighted NMR and ECD Workflows for Natural Product Structure Elucidation on Slurm Clusters. ChemRxiv 2026. DOI: 10.26434/chemrxiv.15015330/v1.',
     'xtb': 'Semiempirical Extended Tight-Binding Program Package. https://github.com/grimme-lab/xtb.',
     'gfn0': 'Pracht, P.; Caldeweyher, E.; Ehlert, S.; Grimme, S. A Robust Non-Self-Consistent Tight-Binding Quantum Chemistry Method for Large Molecules. ChemRxiv 2019. DOI: 10.26434/chemrxiv.8326202.v1.',
     'molclus': 'Lu, T. Molclus program. http://www.keinsci.com/research/molclus.html.',

@@ -1,5 +1,7 @@
 # NEFlow
 
+> **Preprint:** Xu, Q.; Du, Y. *NEFlow: Automated Conformer-Weighted NMR and ECD Workflows for Natural Product Structure Elucidation on Slurm Clusters.* ChemRxiv **2026**, DOI: [10.26434/chemrxiv.15015330/v1](https://doi.org/10.26434/chemrxiv.15015330/v1).
+
 NEFlow 1.5.2 connects conformer searching, quantum-chemical calculations and Boltzmann averaging for NMR and electronic circular dichroism (ECD). It runs on a Linux Slurm cluster. A chemist supplies a stereochemically defined structure, chooses the spectroscopy and reviews the calculation plan before submitting it.
 
 ## Install on a Slurm cluster
@@ -113,6 +115,10 @@ NEFlow recognizes completed Slurm arrays through accounting records when an old 
 
 ## Citation, licensing and research data
 
-Cite NEFlow 1.5.2 using the software citation and cite the programs and methods used in the calculation. The NEFlow code is released under GPL-2.0-only. Shermo is distributed as a separate executable under its author's terms. [NEFlow citation](CITATION.cff) · [NEFlow license](LICENSE) · [Shermo license](vendor/shermo-2.6.2-linux-x86_64/LICENSE.txt) · [Dependency and citation guide](THIRD_PARTY.md)
+If you use NEFlow in your research, please cite:
+
+> Xu, Q.; Du, Y. NEFlow: Automated Conformer-Weighted NMR and ECD Workflows for Natural Product Structure Elucidation on Slurm Clusters. *ChemRxiv* **2026**. DOI: [10.26434/chemrxiv.15015330/v1](https://doi.org/10.26434/chemrxiv.15015330/v1).
+
+Please also cite the external quantum-chemistry programs and computational methods used in your calculations (automatically compiled in the generated Word SI). The NEFlow code is released under GPL-2.0-only. Shermo is distributed as a separate executable under its author's terms. [NEFlow citation](CITATION.cff) · [NEFlow license](LICENSE) · [Shermo license](vendor/shermo-2.6.2-linux-x86_64/LICENSE.txt) · [Dependency and citation guide](THIRD_PARTY.md)
 
 Keep molecular structures, project directories, calculation inputs and logs, spectra and supporting information on your approved research storage. When reporting an issue, describe the software behavior and remove research data from any material you share.
